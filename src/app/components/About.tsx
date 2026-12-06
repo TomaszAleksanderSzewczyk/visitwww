@@ -59,34 +59,7 @@ const About: React.FC = () => {
                     software solutions for businesses.
                 </p>
                 <p className="text-textLight text-left leading-relaxed mt-8">
-                    In my spare time, I enjoy learning new technologies and languages,
-                    and recording my podcast{" "}
-                    <a
-                        href="https://www.youtube.com/@coprzyniesieprzyszlosc"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="text-oldMoneyGreen hover:text-oldMoneyYellowHover"
-                    >
-                        <b>&quot;Co przyniesie przyszłość?&quot;</b>
-                    </a>
-                    , available on{" "}
-                    <a
-                        href="https://www.youtube.com/@coprzyniesieprzyszlosc"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="text-oldMoneyGreen hover:text-oldMoneyYellowHover"
-                    >
-                        <b>YouTube</b>
-                    </a>{" "}
-                    and{" "}
-                    <a
-                        href="https://creators.spotify.com/pod/show/przyszlosc"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="text-oldMoneyGreen hover:text-oldMoneyYellowHover"
-                    >
-                        <b>Spotify</b>
-                    </a>.
+                    In my spare time, I enjoy learning new technologies and languages.
                 </p>
             </div>
         </section>

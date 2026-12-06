@@ -1,5 +1,5 @@
 'use client';
-import { FaGithub, FaLinkedin, FaInstagram } from "react-icons/fa";
+import { FaGithub, FaLinkedin } from "react-icons/fa";
 
 const SocialLinks: React.FC = () => {
     return (
@@ -19,14 +19,6 @@ const SocialLinks: React.FC = () => {
                 className=" hover:text-oldMoneyYellowHover text-oldMoneyGreen items-center space-x-2 text-textLight hover:text-accent transition-all duration-300"
             >
                 <FaLinkedin size={24} />
-            </a>
-            <a
-                href="https://instagram.com/co_przyniesie_przyszlosc"
-                target="_blank"
-                rel="noopener noreferrer"
-                className=" hover:text-oldMoneyYellowHover text-oldMoneyGreen flex items-center space-x-2 text-textLight hover:text-accent transition-all duration-300"
-            >
-                <FaInstagram size={24} />
             </a>
         </div>
     );
